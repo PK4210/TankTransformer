@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp -r \"D:/Gráficos/hw3d/include/GL\" ~/source/repos/Plano-de-Corte/Plano-de-Corte/)",
+      "Bash(cp -r \"D:/Gráficos/hw3d/lib/x64\" ~/source/repos/Plano-de-Corte/Plano-de-Corte/lib/)",
+      "Bash(cp \"D:/Gráficos/hw3d/x64/Debug/freeglut.dll\" ~/source/repos/Plano-de-Corte/Plano-de-Corte/x64/Debug/)",
+      "Bash(cp \"D:/Gráficos/hw3d/x64/Debug/glew32.dll\" ~/source/repos/Plano-de-Corte/Plano-de-Corte/x64/Debug/)",
+      "Bash(cp \"D:/Gráficos/hw3d/x64/Debug/freeglut.dll\" ~/source/repos/Plano-de-Corte/x64/Debug/)",
+      "Bash(cp \"D:/Gráficos/hw3d/x64/Debug/glew32.dll\" ~/source/repos/Plano-de-Corte/x64/Debug/)"
+    ]
+  }
+}
